@@ -1,0 +1,66 @@
+{
+  "primary": {
+    "main": "#00796B",
+    "light": "#26A69A",
+    "dark": "#004D40",
+    "contrastText": "#FFFFFF"
+  },
+  "secondary": {
+    "main": "#FFB300",
+    "light": "#FFD54F",
+    "dark": "#FF8F00",
+    "contrastText": "#000000"
+  },
+  "accent": {
+    "main": "#009688",
+    "light": "#4DB6AC",
+    "dark": "#00695C",
+    "contrastText": "#FFFFFF"
+  },
+  "background": {
+    "default": "#E0F7FA",
+    "paper": "#FFFFFF",
+    "dark": "#B2EBF2"
+  },
+  "text": {
+    "primary": "#004D40",
+    "secondary": "#00695C",
+    "disabled": "#78909C"
+  },
+  "error": {
+    "main": "#D32F2F",
+    "light": "#EF5350",
+    "dark": "#C62828",
+    "contrastText": "#FFFFFF"
+  },
+  "warning": {
+    "main": "#FFA000",
+    "light": "#CDA238",
+    "dark": "#F57C00",
+    "contrastText": "#000000"
+  },
+  "info": {
+    "main": "#1976D2",
+    "light": "#64B5F6",
+    "dark": "#0D47A1",
+    "contrastText": "#FFFFFF"
+  },
+  "success": {
+    "main": "#388E3C",
+    "light": "#66BB6A",
+    "dark": "#1B5E20",
+    "contrastText": "#FFFFFF"
+  },
+  "grey": {
+    "50": "#FAFAFA",
+    "100": "#F5F5F5",
+    "200": "#EEEEEE",
+    "300": "#E0E0E0",
+    "400": "#BDBDBD",
+    "500": "#9E9E9E",
+    "600": "#757575",
+    "700": "#616161",
+    "800": "#424242",
+    "900": "#212121"
+  }
+}
